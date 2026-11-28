@@ -17,28 +17,24 @@ export default function Home() {
       </nav>
 
       <section className="hero">
-        <p className="eyebrow">
-          CREATIVE STRATEGIST & DIGITAL CREATOR
-        </p>
+        <p className="eyebrow">B.TECH IT STUDENT · WEB DEVELOPER</p>
 
-        <h1>
-          Ideas worth
-          <br />
-          <span>seeing.</span> Stories worth
-          <br />
-          remembering.
-        </h1>
+<h1>
+  Building ideas into<br />
+  <span>digital experiences.</span>
+</h1>
 
-        <div className="hero-bottom">
-          <p>
-            I create meaningful digital experiences
-            through creativity, strategy and storytelling.
-          </p>
-
-          <a href="#work" className="discover">
-            DISCOVER MY WORK ↓
-          </a>
-        </div>
+<div className="hero-bottom">
+  <p>
+    I'm Pranjal, an aspiring web developer passionate
+    about building creative, functional and meaningful
+    digital experiences.
+  </p>
+  <a href="#work" className="discover">
+    EXPLORE MY WORK ↓
+  </a>
+</div>
+       
 
         <div className="hero-image">
           <div className="image-caption">
